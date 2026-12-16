@@ -1,0 +1,36 @@
+{
+  "brand": "Ravan by Jinan",
+  "products": [
+    {
+      "title": "Facial Elixir Mist (Bottle) \u2013 Ravan",
+      "url": "https://madebynaturelb.com/shop/facial-elixir-mist-bottle-ravan/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2533479154-1.jpg",
+      "price": "5.50",
+      "file": "facial-elixir-mist-bottle-ravan.jpg"
+    },
+    {
+      "title": "Soap Laurel 60% (Bar) \u2013 Ravan",
+      "url": "https://madebynaturelb.com/shop/soap-laurel-60-bar-ravan/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2532172656-1.jpg",
+      "price": "9.00",
+      "file": "soap-laurel-60-bar-ravan.jpg"
+    },
+    {
+      "title": "Soap Extra Virgin Olive Oil (Bar) \u2013 Ravan",
+      "url": "https://madebynaturelb.com/shop/soap-extra-virgin-olive-oil-bar-ravan/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2532228573-1.jpg",
+      "price": "4.00",
+      "file": "soap-extra-virgin-olive-oil-bar-ravan.jpg"
+    },
+    {
+      "title": "Cacao Butter Raw (Jar) \u2013 Ravan",
+      "url": "https://madebynaturelb.com/shop/cacao-butter-raw-jar-ravan/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2532184633-1.jpg",
+      "price": "7.00",
+      "file": "cacao-butter-raw-jar-ravan.jpg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-16",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=ravan-by-jinan-a"
+}
