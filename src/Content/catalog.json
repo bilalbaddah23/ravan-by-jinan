@@ -1,36 +1,88 @@
 {
   "brand": "Ravan by Jinan",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=ravan-by-jinan-a",
+  "category": "Bath and body",
+  "tagline": "At the washstand",
+  "intro": "Compare laurel and olive oil soaps alongside a facial mist and raw cacao butter.",
+  "about": "Ravan by Jinan offers skin care and soaps, made in Lebanon. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/facial-elixir-mist-bottle-ravan.jpg",
+  "story": "/images/soap-laurel-60-bar-ravan.jpg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Facial Elixir Mist (Bottle) \u2013 Ravan",
-      "url": "https://madebynaturelb.com/shop/facial-elixir-mist-bottle-ravan/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2533479154-1.jpg",
-      "price": "5.50",
-      "file": "facial-elixir-mist-bottle-ravan.jpg"
+      "id": "facial-elixir-mist-bottle",
+      "name": "Facial Elixir Mist (Bottle)",
+      "collection": "Skin care",
+      "audience": "Discover",
+      "family": "",
+      "description": "Facial Elixir Mist (Bottle), from Ravan by Jinan. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 5.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/facial-elixir-mist-bottle-ravan.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/facial-elixir-mist-bottle-ravan/"
     },
     {
-      "title": "Soap Laurel 60% (Bar) \u2013 Ravan",
-      "url": "https://madebynaturelb.com/shop/soap-laurel-60-bar-ravan/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2532172656-1.jpg",
-      "price": "9.00",
-      "file": "soap-laurel-60-bar-ravan.jpg"
+      "id": "soap-laurel-60-bar",
+      "name": "Soap Laurel 60% (Bar)",
+      "collection": "Soaps",
+      "audience": "Discover",
+      "family": "",
+      "description": "Soap Laurel 60% (Bar), from Ravan by Jinan. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 9.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/soap-laurel-60-bar-ravan.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/soap-laurel-60-bar-ravan/"
     },
     {
-      "title": "Soap Extra Virgin Olive Oil (Bar) \u2013 Ravan",
-      "url": "https://madebynaturelb.com/shop/soap-extra-virgin-olive-oil-bar-ravan/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2532228573-1.jpg",
-      "price": "4.00",
-      "file": "soap-extra-virgin-olive-oil-bar-ravan.jpg"
+      "id": "soap-extra-virgin-olive-oil-bar",
+      "name": "Soap Extra Virgin Olive Oil (Bar)",
+      "collection": "Soaps",
+      "audience": "Discover",
+      "family": "",
+      "description": "Soap Extra Virgin Olive Oil (Bar), from Ravan by Jinan. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/soap-extra-virgin-olive-oil-bar-ravan.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/soap-extra-virgin-olive-oil-bar-ravan/"
     },
     {
-      "title": "Cacao Butter Raw (Jar) \u2013 Ravan",
-      "url": "https://madebynaturelb.com/shop/cacao-butter-raw-jar-ravan/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2532184633-1.jpg",
-      "price": "7.00",
-      "file": "cacao-butter-raw-jar-ravan.jpg"
+      "id": "cacao-butter-raw-jar",
+      "name": "Cacao Butter Raw (Jar)",
+      "collection": "Skin care",
+      "audience": "Discover",
+      "family": "",
+      "description": "Cacao Butter Raw (Jar), from Ravan by Jinan. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 7.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/cacao-butter-raw-jar-ravan.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/cacao-butter-raw-jar-ravan/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-16",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=ravan-by-jinan-a"
+  "services": [],
+  "branches": []
 }
