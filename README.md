@@ -11,3 +11,5 @@ Rebuild the hosting folder: `dotnet publish src/Storefront.csproj -c Release -r 
 On Windows IIS use `deployment/Install-IIS.ps1 -HostName ravan-by-jinan.duckdns.org`.
 
 Ready to deploy — 17 December 2026. Multi-page version. Live address: https://ravan-by-jinan.duckdns.org/
+
+Ready to deploy — 2026-12-20 (verified business contacts: Instagram, WhatsApp, phone, email)
